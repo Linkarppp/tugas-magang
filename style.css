@@ -1,0 +1,28 @@
+body {
+    background-color: #f7f7f7; /* Background abu-abu muda */
+}
+
+/* Card Produk */
+.product-card {
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Penyesuaian tampilan Judul Produk */
+.product-title-custom {
+    min-height: 40px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Batasi hingga 2 baris */
+    -webkit-box-orient: vertical;  
+}
+
+/* Penyesuaian untuk tampilan card placeholder (opsional) */
+.product-placeholder {
+    opacity: 0.7;
+}
